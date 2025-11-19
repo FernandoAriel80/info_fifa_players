@@ -1,3 +1,4 @@
+// Repositories cambios para merge a main
 const { sequelize } = require('./infrastructure/database/sequelize');
 
 // Repositories
